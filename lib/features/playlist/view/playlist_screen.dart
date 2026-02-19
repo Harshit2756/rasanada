@@ -1,7 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import '../../../../domain/providers/playlist_provider.dart';
-import '../../../../domain/providers/audio_player_provider.dart';
+import 'package:rasanada/features/audio_player/viewmodel/audio_player_provider.dart';
+import 'package:rasanada/features/playlist/viewmodel/playlist_provider.dart';
+
 import 'widgets/playlist_item.dart';
 
 class PlaylistScreen extends ConsumerWidget {

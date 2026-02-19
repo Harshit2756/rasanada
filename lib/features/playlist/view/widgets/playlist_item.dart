@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import '../../../../../data/models/audio_file_model.dart';
-import '../../../../../core/utils/audio_utils.dart';
+import '../../../../data/models/audio_file_model.dart';
+import '../../../../core/utils/audio_utils.dart';
 
 class PlaylistItem extends StatelessWidget {
   final AudioFileModel audioFile;

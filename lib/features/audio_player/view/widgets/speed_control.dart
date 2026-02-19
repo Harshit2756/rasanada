@@ -1,7 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import '../../../../../domain/providers/audio_player_provider.dart';
-import '../../../../../core/constants/app_constants.dart';
+import 'package:rasanada/features/audio_player/viewmodel/audio_player_provider.dart';
+
+import '../../../../core/constants/app_constants.dart';
 
 class SpeedControl extends ConsumerStatefulWidget {
   const SpeedControl({super.key});

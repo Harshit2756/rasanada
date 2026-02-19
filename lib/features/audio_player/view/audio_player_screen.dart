@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import '../../../../domain/providers/audio_player_provider.dart';
+import 'package:rasanada/features/audio_player/viewmodel/audio_player_provider.dart';
 import 'widgets/playback_controls.dart';
 import 'widgets/progress_slider.dart';
 import 'widgets/speed_control.dart';

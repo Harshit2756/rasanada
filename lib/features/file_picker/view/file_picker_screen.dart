@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import '../../../../domain/providers/file_picker_provider.dart';
-import '../../../../domain/providers/playlist_provider.dart';
+import 'package:rasanada/features/file_picker/viewmodel/file_picker_provider.dart';
+import 'package:rasanada/features/playlist/viewmodel/playlist_provider.dart';
 
 class FilePickerScreen extends ConsumerWidget {
   const FilePickerScreen({super.key});

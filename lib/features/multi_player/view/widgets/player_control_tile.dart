@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
-import '../../../../../domain/providers/multi_player_provider.dart';
+
+import '../../viewmodel/multi_player_provider.dart';
 
 class PlayerControlTile extends StatelessWidget {
   final PlayerStateModel playerState;

@@ -1,7 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import '../../../../../domain/providers/audio_player_provider.dart';
-import '../../../../../core/utils/audio_utils.dart';
+import 'package:rasanada/features/audio_player/viewmodel/audio_player_provider.dart';
+
+import '../../../../core/utils/audio_utils.dart';
 
 class ProgressSlider extends ConsumerStatefulWidget {
   const ProgressSlider({super.key});

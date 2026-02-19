@@ -1,6 +1,6 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import '../../data/models/audio_file_model.dart';
-import '../services/multi_player_service.dart';
+import '../../../data/models/audio_file_model.dart';
+import '../../../data/services/multi_player_service.dart';
 
 class PlayerStateModel {
   final String id;

@@ -1,5 +1,5 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import '../../data/models/audio_file_model.dart';
+import '../../../data/models/audio_file_model.dart';
 
 class PlaylistNotifier extends Notifier<List<AudioFileModel>> {
   @override

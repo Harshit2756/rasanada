@@ -1,8 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-
-import '../../../../domain/providers/file_picker_provider.dart';
-import '../../../../domain/providers/multi_player_provider.dart';
+import 'package:rasanada/features/file_picker/viewmodel/file_picker_provider.dart';
+import 'package:rasanada/features/multi_player/viewmodel/multi_player_provider.dart';
 import 'widgets/player_control_tile.dart';
 
 class MultiPlayerScreen extends ConsumerWidget {
